@@ -13,7 +13,8 @@
 ---
 
 ## Table of Contents
-
+* This repository is a mirror and continuation of:
+  https://github.com/khoih-prog/WebServer_WT32_ETH01 (archived)
 * [Important Change from v1.5.0](#Important-Change-from-v150)
 * [Why do we need this WebServer_WT32_ETH01 library](#why-do-we-need-this-webserver_wt32_eth01-library)
   * [Important notes](#Important-notes)
