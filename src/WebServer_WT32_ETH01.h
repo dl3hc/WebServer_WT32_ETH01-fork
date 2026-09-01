@@ -56,7 +56,7 @@
 
 #define WEBSERVER_WT32_ETH01_VERSION_INT      1005001
 
-#if ESP32
+#if defined(ESP32)
   #warning Using ESP32 architecture for WebServer_WT32_ETH01
   #define BOARD_NAME      "WT32-ETH01"
 #else
